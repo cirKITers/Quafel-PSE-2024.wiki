@@ -1,5 +1,8 @@
 # QuafelWeb
 
-# Projekt Anforderungen
-
+# Projekt
 ## Pflichtenheft
+## Entwurf
+## Implementierung
+## Testen
+## Abnahme
